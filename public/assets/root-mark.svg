@@ -1,0 +1,15 @@
+<svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>ROOT mark — terminal hoofd</title>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <rect stroke-width="3" x="0" y="0" width="200" height="180" rx="18"></rect>
+    <rect stroke-width="1.8" x="14" y="14" width="172" height="152" rx="10"></rect>
+    <circle stroke-width="2.2" cx="72" cy="72" r="26"></circle>
+    <circle stroke-width="2.2" cx="128" cy="72" r="26"></circle>
+    <line stroke-width="2.2" x1="98" y1="72" x2="102" y2="72"></line>
+    <line stroke-width="2.2" x1="46" y1="70" x2="30" y2="68"></line>
+    <line stroke-width="2.2" x1="154" y1="70" x2="170" y2="68"></line>
+    <path stroke-width="2.2" d="M26 136 L38 148 L26 160"></path>
+    <line stroke-width="2.2" x1="46" y1="148" x2="90" y2="148"></line>
+    <rect stroke-width="2" x="94" y="140" width="12" height="18" rx="2" opacity="0.6"></rect>
+  </g>
+</svg>
