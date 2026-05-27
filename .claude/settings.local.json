@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//private/tmp/**)",
+      "Bash(unzip -o /Users/bartvandeklundert/Downloads/ROOT.zip -d ROOT_extracted)",
+      "Bash(npx --yes create-next-app@latest . --typescript --eslint --app --no-tailwind --no-src-dir --import-alias \"@/*\")",
+      "Bash(npx --yes create-next-app@latest root-blog --typescript --eslint --app --no-tailwind --no-src-dir --import-alias \"@/*\")",
+      "Bash(mkdir -p /Users/bartvandeklundert/Documents/Websites/Root/styles /Users/bartvandeklundert/Documents/Websites/Root/lib /Users/bartvandeklundert/Documents/Websites/Root/contexts /Users/bartvandeklundert/Documents/Websites/Root/components/admin /Users/bartvandeklundert/Documents/Websites/Root/app/about /Users/bartvandeklundert/Documents/Websites/Root/app/posts/\\\\[id\\\\] /Users/bartvandeklundert/Documents/Websites/Root/app/admin/posts/new \"/Users/bartvandeklundert/Documents/Websites/Root/app/admin/posts/[id]\" /Users/bartvandeklundert/Documents/Websites/Root/app/admin/drafts /Users/bartvandeklundert/Documents/Websites/Root/app/admin/tags /Users/bartvandeklundert/Documents/Websites/Root/app/admin/settings && echo \"dirs created\")",
+      "Bash(npm install *)",
+      "Bash(node -e \"require\\('/Users/bartvandeklundert/Documents/Websites/Root/node_modules/next/dist/server/require-hook'\\)\")",
+      "Bash(node /Users/bartvandeklundert/Documents/Websites/Root/node_modules/next/dist/bin/next build)",
+      "Bash(ln -s ../next/dist/bin/next /Users/bartvandeklundert/Documents/Websites/Root/node_modules/.bin/next)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__browser_batch",
+      "mcp__Claude_Preview__preview_start",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__computer",
+      "Bash(git add *)",
+      "Bash(git rm *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
